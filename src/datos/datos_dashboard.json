@@ -1,0 +1,292 @@
+{
+  "indicadores": [
+    {
+      "id": 1,
+      "nombre": "ROTACIÓN VOLUNTARIA",
+      "descripcion": "Identificar el porcentaje de rotación que se presenta por trimestre y analizar las causas del mismo",
+      "meta_alcanzar": 0.08,
+      "meta_ambiciosa": 0.05,
+      "direccion": "Minimizar",
+      "frecuencia": "Trimestral",
+      "unidad": "Porcentaje",
+      "mediciones": [
+        {
+          "periodo": "ENE-MAR",
+          "empleados_retirados": 7,
+          "empleados_activos": 97,
+          "resultado": 0.0722
+        },
+        {
+          "periodo": "ABR-JUN",
+          "empleados_retirados": 9,
+          "empleados_activos": 100,
+          "resultado": 0.09
+        },
+        {
+          "periodo": "JUL-SEPT",
+          "empleados_retirados": 6,
+          "empleados_activos": 100,
+          "resultado": 0.06
+        },
+        {
+          "periodo": "OCT-DIC",
+          "empleados_retirados": 4,
+          "empleados_activos": 98,
+          "resultado": 0.0408
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "ROTACIÓN TEMPRANA",
+      "descripcion": "Porcentaje de nuevas contrataciones que dejan la empresa de forma voluntaria en un periodo de tiempo específico (3 meses)",
+      "meta_alcanzar": 0.4,
+      "meta_ambiciosa": 0.2,
+      "direccion": "Minimizar",
+      "frecuencia": "Trimestral",
+      "unidad": "Porcentaje",
+      "mediciones": [
+        {
+          "periodo": "ENE-MAR",
+          "contrataciones_que_dejaron": 6,
+          "total_contrataciones": 14,
+          "resultado": 0.4286
+        },
+        {
+          "periodo": "ABR-JUN",
+          "contrataciones_que_dejaron": 4,
+          "total_contrataciones": 16,
+          "resultado": 0.25
+        },
+        {
+          "periodo": "JUL-SEPT",
+          "contrataciones_que_dejaron": 2,
+          "total_contrataciones": 9,
+          "resultado": 0.2222
+        },
+        {
+          "periodo": "OCT-DIC",
+          "contrataciones_que_dejaron": 1,
+          "total_contrataciones": 6,
+          "resultado": 0.1667
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "ROTACIÓN DESEADA",
+      "descripcion": "Identificar el porcentaje de rotación deseada que se presenta por trimestre y analizar las causas del mismo",
+      "meta_alcanzar": 0.06,
+      "meta_ambiciosa": 0.04,
+      "direccion": "Minimizar",
+      "frecuencia": "Trimestral",
+      "unidad": "Porcentaje",
+      "mediciones": [
+        {
+          "periodo": "ENE-MAR",
+          "empleados_retirados": 6,
+          "empleados_activos": 97,
+          "resultado": 0.0619
+        },
+        {
+          "periodo": "ABR-JUN",
+          "empleados_retirados": 0,
+          "empleados_activos": 100,
+          "resultado": 0.0
+        },
+        {
+          "periodo": "JUL-SEPT",
+          "empleados_retirados": 4,
+          "empleados_activos": 100,
+          "resultado": 0.04
+        },
+        {
+          "periodo": "OCT-DIC",
+          "empleados_retirados": 1,
+          "empleados_activos": 98,
+          "resultado": 0.0102
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "nombre": "CUMPLIMIENTO CRONOGRAMA DE FORMACIÓN Y DESARROLLO",
+      "descripcion": "Verificar el % de cumplimiento de las capacitaciones programadas en el periodo",
+      "meta_alcanzar": 0.75,
+      "meta_ambiciosa": 0.85,
+      "direccion": "Maximizar",
+      "frecuencia": "Trimestral",
+      "unidad": "Porcentaje",
+      "mediciones": [
+        {
+          "periodo": "ENE-MAR",
+          "actividades_ejecutadas": 17,
+          "actividades_programadas": 22,
+          "resultado": 0.7727
+        },
+        {
+          "periodo": "ABR-JUN",
+          "actividades_ejecutadas": 22,
+          "actividades_programadas": 25,
+          "resultado": 0.88
+        },
+        {
+          "periodo": "JUL-SEPT",
+          "actividades_ejecutadas": 17,
+          "actividades_programadas": 20,
+          "resultado": 0.85
+        },
+        {
+          "periodo": "OCT-DIC",
+          "actividades_ejecutadas": 10,
+          "actividades_programadas": 11,
+          "resultado": 0.9091
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "nombre": "COBERTURA DE CAPACITACIONES",
+      "descripcion": "Porcentaje de Trabajadores que reciben Capacitación",
+      "meta_alcanzar": 0.75,
+      "meta_ambiciosa": 0.85,
+      "direccion": "Maximizar",
+      "frecuencia": "Mensual",
+      "unidad": "Porcentaje",
+      "mediciones": [
+        {
+          "periodo": "ENE",
+          "empleados_capacitados": 6,
+          "total_necesitan_capacitacion": 6,
+          "resultado": 1.0
+        },
+        {
+          "periodo": "FEB",
+          "empleados_capacitados": 181,
+          "total_necesitan_capacitacion": 289,
+          "resultado": 0.6263
+        },
+        {
+          "periodo": "MAR",
+          "empleados_capacitados": 149,
+          "total_necesitan_capacitacion": 368,
+          "resultado": 0.4049
+        },
+        {
+          "periodo": "ABR",
+          "empleados_capacitados": 86,
+          "total_necesitan_capacitacion": 90,
+          "resultado": 0.9556
+        },
+        {
+          "periodo": "MAY",
+          "empleados_capacitados": 422,
+          "total_necesitan_capacitacion": 479,
+          "resultado": 0.881
+        },
+        {
+          "periodo": "JUN",
+          "empleados_capacitados": 700,
+          "total_necesitan_capacitacion": 792,
+          "resultado": 0.8838
+        },
+        {
+          "periodo": "JUL",
+          "empleados_capacitados": 80,
+          "total_necesitan_capacitacion": 81,
+          "resultado": 0.99
+        },
+        {
+          "periodo": "AGO",
+          "empleados_capacitados": 231,
+          "total_necesitan_capacitacion": 250,
+          "resultado": 0.92
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "nombre": "GESTIÓN DE RECLUTAMIENTO",
+      "descripcion": "Determinar el porcentaje de solicitudes de personal tramitadas por periodo",
+      "meta_alcanzar": 0.75,
+      "meta_ambiciosa": 0.85,
+      "direccion": "Maximizar",
+      "frecuencia": "Trimestral",
+      "unidad": "Porcentaje",
+      "mediciones": [
+        {
+          "periodo": "ENE-MAR",
+          "solicitudes_anteriores": 1,
+          "solicitudes_actuales": 6,
+          "tramitadas": 2,
+          "canceladas": 1,
+          "resultado": 0.4286
+        },
+        {
+          "periodo": "ABR-JUN",
+          "solicitudes_anteriores": 4,
+          "solicitudes_actuales": 7,
+          "tramitadas": 6,
+          "canceladas": 1,
+          "resultado": 0.6364
+        },
+        {
+          "periodo": "JUL-SEPT",
+          "solicitudes_anteriores": 4,
+          "solicitudes_actuales": 6,
+          "tramitadas": 9,
+          "canceladas": 0,
+          "resultado": 0.9
+        },
+        {
+          "periodo": "OCT-DIC",
+          "solicitudes_anteriores": 1,
+          "solicitudes_actuales": 7,
+          "tramitadas": 2,
+          "canceladas": 0,
+          "resultado": 0.25
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "nombre": "COBERTURA DE VACANTES A TIEMPO",
+      "descripcion": "Determinar el porcentaje de cumplimiento de solicitudes de personal tramitadas dentro de los tiempos establecidos",
+      "meta_alcanzar": 0.75,
+      "meta_ambiciosa": 0.85,
+      "direccion": "Maximizar",
+      "frecuencia": "Trimestral",
+      "unidad": "Porcentaje",
+      "mediciones": [
+        {
+          "periodo": "ENE-MAR",
+          "solicitudes_cargadas": 6,
+          "tramitadas_a_tiempo": 3,
+          "tramitadas_fuera_tiempo": 3,
+          "resultado": 0.5
+        },
+        {
+          "periodo": "ABR-JUN",
+          "solicitudes_cargadas": 7,
+          "tramitadas_a_tiempo": 2,
+          "tramitadas_fuera_tiempo": 5,
+          "resultado": 0.2857
+        },
+        {
+          "periodo": "JUL-SEPT",
+          "solicitudes_cargadas": 6,
+          "tramitadas_a_tiempo": 3,
+          "tramitadas_fuera_tiempo": 3,
+          "resultado": 0.5
+        },
+        {
+          "periodo": "OCT-DIC",
+          "solicitudes_cargadas": 7,
+          "tramitadas_a_tiempo": 2,
+          "tramitadas_fuera_tiempo": 5,
+          "resultado": 0.2857
+        }
+      ]
+    }
+  ]
+}
